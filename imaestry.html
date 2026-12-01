@@ -1,45 +1,36 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="iMaestry: gestão musical de equipes, repertórios, escalas e setlists. Conheça o projeto e experimente o protótipo interativo." />
     <title>iMaestry | Daniel Portfólio</title>
     <link rel="stylesheet" href="style.css" />
     <style>
         .detail-header {
-            margin-bottom: 30px;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-            padding-bottom: 20px;
+            margin-bottom: 28px;
+            border-bottom: 1px solid rgba(255,255,255,.1);
+            padding-bottom: 22px;
         }
-
         .detail-header h2 {
-            font-size: 2.5em;
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
             color: var(--primary);
             margin-bottom: 10px;
         }
-
-        .detail-section {
-            margin-bottom: 40px;
-        }
-
+        .detail-section { margin-bottom: 32px; }
         .detail-section h3 {
             color: var(--accent);
-            font-size: 1.5em;
-            margin-bottom: 15px;
+            font-size: 1.45rem;
+            margin-bottom: 13px;
         }
-
-        .detail-list {
-            list-style: none;
-            padding: 0;
-        }
-
+        .detail-section p { line-height: 1.75; }
+        .detail-list { list-style: none; padding: 0; }
         .detail-list li {
-            margin-bottom: 10px;
-            padding-left: 20px;
+            margin-bottom: 11px;
+            padding-left: 21px;
             position: relative;
+            line-height: 1.65;
         }
-
         .detail-list li::before {
             content: "•";
             color: var(--primary);
@@ -47,34 +38,77 @@
             position: absolute;
             left: 0;
         }
-
         .back-link {
             display: inline-flex;
             align-items: center;
             color: var(--text-muted);
             text-decoration: none;
-            margin-bottom: 20px;
-            font-size: 0.9em;
+            margin-bottom: 22px;
+            font-size: .9rem;
         }
-
-        .back-link:hover {
-            color: var(--primary);
+        .back-link:hover { color: var(--primary); }
+        .project-brand {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 22px;
+            margin-bottom: 30px;
+            padding: 23px;
+            border: 1px solid rgba(255,255,255,.1);
+            border-radius: 16px;
+            background: linear-gradient(115deg,rgba(112,37,138,.14),rgba(48,185,207,.06));
         }
-
+        .project-brand img {
+            width: min(240px, 100%);
+            max-height: 125px;
+            object-fit: contain;
+        }
+        .project-brand p { flex: 1 1 210px; line-height: 1.65; margin: 0; }
+        .demo-note {
+            border-left: 3px solid #30b9cf;
+            border-radius: 0 10px 10px 0;
+            background: rgba(48,185,207,.075);
+            padding: 14px 16px;
+            margin: 8px 0 28px;
+            line-height: 1.6;
+        }
         .action-area {
-            margin-top: 40px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 12px;
+            margin-top: 30px;
+        }
+        .action-area .btn { text-align: center; }
+        .action-area .btn-secondary {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            border: 1px solid rgba(255,255,255,.3);
+            color: var(--text);
+            padding: 12px 19px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: border-color .2s, background .2s;
+        }
+        .action-area .btn-secondary:hover {
+            border-color: var(--accent);
+            background: rgba(255,255,255,.05);
+        }
+        @media (max-width: 520px) {
+            .project-brand { padding: 18px; }
+            .action-area { flex-direction: column; align-items: stretch; }
+            .action-area .btn, .action-area .btn-secondary { width: 100%; }
         }
     </style>
 </head>
-
 <body>
     <div class="container">
-        <!-- Sidebar -->
         <aside class="sidebar">
             <img src="img/dan_perfil_portfolio2.png" alt="Daniel Perfil" class="profile-img" />
             <h1>Daniel</h1>
             <p>Desenvolvedor Fullstack</p>
-            <nav>
+            <nav aria-label="Menu do portfólio">
                 <ul>
                     <li><a href="index.html#home">Início</a></li>
                     <li><a href="index.html#projetos">Projetos</a></li>
@@ -82,42 +116,39 @@
                     <li><a href="index.html#contato">Contato</a></li>
                 </ul>
             </nav>
-            <footer>
-                <p>&copy; 2025 Daniel. Todos os direitos reservados.</p>
-            </footer>
+            <footer><p>&copy; 2026 Daniel. Todos os direitos reservados.</p></footer>
         </aside>
-
-        <!-- Main Content -->
         <main class="content">
-            <a href="index.html" class="back-link">← Voltar para o Portfólio</a>
-
+            <a href="index.html#projetos" class="back-link">← Voltar para o Portfólio</a>
             <div class="detail-header">
-                <h2>iMaestry – Música e Tecnologia</h2>
-                <p class="tagline">Plataforma educativa unindo música e Inteligência Artificial.</p>
+                <h2>iMaestry – Gestão Musical Inteligente</h2>
+                <p class="tagline">Equipes, escalas, repertório e setlists em uma só experiência.</p>
             </div>
-
+            <div class="project-brand">
+                <img src="img/logos_cards/imaestry_logo.png" alt="Logomarca do iMaestry" />
+                <p>Um ambiente digital para músicos, líderes e instituições organizarem suas atividades musicais com navegação clara, ferramentas práticas e uma demonstração que você pode experimentar.</p>
+            </div>
             <div class="detail-section">
                 <h3>O que é</h3>
-                <p>Plataforma digital voltada ao aprendizado musical, integrando tecnologia moderna para auxiliar
-                    estudantes e professores na jornada da educação musical.</p>
+                <p>O iMaestry é um projeto de gestão e organização musical. A demonstração interativa permite explorar os principais fluxos do sistema, simular registros e testar recursos diretamente no navegador, em computadores e celulares.</p>
             </div>
-
             <div class="detail-section">
-                <h3>Pontos Fortes</h3>
+                <h3>Pontos fortes</h3>
                 <ul class="detail-list">
-                    <li>Sistema de autenticação híbrido: Login tradicional + Social Login (Google)</li>
-                    <li>Forte preocupação com acessibilidade (melhores práticas de ARIA e navegação)</li>
-                    <li>Base sólida preparada para expansão com funcionalidades de IA aplicada à música</li>
-                    <li>Estrutura robusta para entrega de conteúdo educacional e dashboards de aluno</li>
+                    <li>Organização de equipes musicais e códigos demonstrativos de convite</li>
+                    <li>Cadastro de músicos, instituições, categorias e funções</li>
+                    <li>Repertório com busca, filtros e importação de músicas por CSV ou texto</li>
+                    <li>Montagem de setlists e gerenciamento de escalas e avisos</li>
+                    <li>Ferramentas de metrônomo, aniversariantes e ranking de repertório local</li>
+                    <li>Interface responsiva com menu adaptado a dispositivos móveis</li>
                 </ul>
             </div>
-
+            <p class="demo-note"><strong>Sobre a demonstração:</strong> os dados são salvos apenas neste navegador, por armazenamento local. A importação direta do Spotify, o login e os serviços do sistema de produção não são executados por esta versão demonstrativa.</p>
             <div class="action-area">
-                <a href="https://imaestry.miroutepe.com.br/" target="_blank" class="btn">Acessar Projeto Online</a>
+                <a href="imaestry-demo.html" class="btn">Experimentar Demonstração</a>
+                <a href="https://imaestry.miroutepe.com.br/" target="_blank" rel="noopener noreferrer" class="btn-secondary">Acessar Projeto Online</a>
             </div>
-
         </main>
     </div>
 </body>
-
 </html>
