@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GeoGestão: plataforma demonstrativa de engenharia de custos, orçamentos e gestão operacional de serviços de georreferenciamento e topografia.">
+    <meta name="theme-color" content="#132b2a">
+    <title>GeoGestão | Daniel Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Estilos locais. Nenhuma alteração necessária no style.css do portfólio. */
+        .content { min-width: 0; }
+        .gg-back { display:inline-flex; align-items:center; gap:8px; margin-bottom:24px; color:var(--text-muted,#b6c2c6); text-decoration:none; font-size:.92rem; }
+        .gg-back:hover { color:#70ddbb; }
+        .gg-heading { padding-bottom:22px; margin-bottom:23px; border-bottom:1px solid rgba(255,255,255,.1); }
+        .gg-heading h2 { color:#80dfc2; margin:0 0 9px; font-size:clamp(1.85rem,4vw,2.65rem); line-height:1.2; }
+        .gg-heading p { color:#b3c2be; line-height:1.55; margin:0; }
+        .gg-hero { position:relative; isolation:isolate; overflow:hidden; display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr); align-items:center; gap:22px; padding:clamp(22px,4vw,40px); margin-bottom:26px; background:radial-gradient(circle at 88% 23%,rgba(71,155,132,.32),transparent 46%),linear-gradient(125deg,#122927,#1a3e39); border:1px solid rgba(144,227,201,.23); border-radius:18px; }
+        .gg-hero:after { content:''; position:absolute; width:310px; height:310px; border:1px solid rgba(144,227,201,.1); border-radius:50%; right:-100px; top:-150px; z-index:-1; }
+        .gg-eyebrow { color:#a3f1d3; font-size:.72rem; letter-spacing:.17em; text-transform:uppercase; font-weight:800; margin:0 0 15px; }
+        .gg-hero-logo { width:min(100%,470px); display:block; height:auto; }
+        .gg-hero-desc { margin:17px 0 0; max-width:650px; color:#d2e6df; line-height:1.75; }
+        .gg-hero-side { display:grid; gap:12px; }
+        .gg-stat { padding:16px 18px; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.1); border-radius:12px; }
+        .gg-stat strong { display:block; color:#f0fdf7; font-size:1.35rem; line-height:1.15; margin-bottom:4px; }
+        .gg-stat small { color:#b4d2c7; line-height:1.4; }
+        .gg-notice { padding:13px 16px; border-left:3px solid #75cbb0; background:rgba(83,161,135,.12); border-radius:0 10px 10px 0; margin:0 0 27px; color:#d8e3de; line-height:1.65; }
+        .gg-section { margin:0 0 31px; }
+        .gg-section h3 { font-size:1.35rem; color:#9ee5ce; margin:0 0 12px; }
+        .gg-section p { line-height:1.75; margin:0 0 12px; }
+        .gg-shot { width:100%; height:auto; display:block; border-radius:13px; border:1px solid rgba(255,255,255,.15); box-shadow:0 18px 35px rgba(0,0,0,.22); }
+        .gg-fig { margin:0 0 30px; }
+        .gg-fig figcaption { font-size:.83rem; color:#abbdb8; line-height:1.6; margin-top:10px; }
+        .gg-feature-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+        .gg-feature { background:rgba(255,255,255,.035); border:1px solid rgba(255,255,255,.09); border-radius:12px; padding:17px; }
+        .gg-feature strong { color:#e5fff5; display:block; margin-bottom:7px; }
+        .gg-feature p { color:#b9c8c3; font-size:.92rem; line-height:1.65; margin:0; }
+        .gg-tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:15px; }
+        .gg-tags span { display:inline-flex; align-items:center; padding:7px 11px; border:1px solid rgba(111,210,178,.34); background:rgba(111,210,178,.1); color:#a9e3d0; border-radius:999px; font-size:.8rem; }
+        .gg-actions { display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin-top:28px; }
+        .gg-actions .btn { text-decoration:none; }
+        .gg-btn-alt { text-decoration:none; color:#c5e5d8; border:1px solid rgba(146,214,190,.5); border-radius:7px; padding:12px 18px; font-weight:700; display:inline-flex; align-items:center; justify-content:center; }
+        .gg-btn-alt:hover { color:white; background:rgba(146,214,190,.1); }
+        @media(max-width:740px) { .gg-hero { grid-template-columns:1fr; } .gg-hero-side { grid-template-columns:repeat(3,minmax(0,1fr)); } .gg-feature-grid { grid-template-columns:1fr; } }
+        @media(max-width:520px) { .gg-hero-side { grid-template-columns:1fr; } .gg-stat { padding:12px 14px; } .gg-actions > a { width:100%; text-align:center; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <img src="img/dan_perfil_portfolio2.png" alt="Daniel Perfil" class="profile-img">
+            <h1>Daniel</h1>
+            <p>Desenvolvedor Fullstack</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html#home">Início</a></li>
+                    <li><a href="index.html#projetos">Projetos</a></li>
+                    <li><a href="index.html#sobre">Sobre</a></li>
+                    <li><a href="index.html#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <footer><p>&copy; 2026 Daniel. Todos os direitos reservados.</p></footer>
+        </aside>
+
+        <main class="content">
+            <a href="index.html#projetos" class="gg-back">← Voltar para o Portfólio</a>
+            <header class="gg-heading">
+                <h2>GeoGestão</h2>
+                <p>Engenharia de custos, gestão operacional e acompanhamento contratual em uma única plataforma.</p>
+            </header>
+
+            <section class="gg-hero" aria-label="Apresentação do GeoGestão">
+                <div>
+                    <p class="gg-eyebrow">Georreferenciamento &amp; Topografia</p>
+                    <img src="img/logos_cards/geogestao_logo.png" alt="GeoGestão - identidade visual" class="gg-hero-logo">
+                    <p class="gg-hero-desc">Da planilha de engenharia à gestão integrada: orçamentos, equipes de campo, produtividade, frota, insumos, composição de custos e decisões baseadas em indicadores.</p>
+                </div>
+                <div class="gg-hero-side" aria-label="Dimensões do projeto demonstrativo">
+                    <div class="gg-stat"><strong>12 telas</strong><small>Gestão técnica e operacional</small></div>
+                    <div class="gg-stat"><strong>BDI e custos</strong><small>Formação de preços e cenários</small></div>
+                    <div class="gg-stat"><strong>Responsivo</strong><small>Desktop e dispositivos móveis</small></div>
+                </div>
+            </section>
+
+            <p class="gg-notice"><strong>Demonstração técnica:</strong> os números da tela representam um cenário de referência de engenharia de custos. A versão pública armazena dados localmente no navegador; não deve ser interpretada como um ERP de produção com backend conectado.</p>
+
+            <section class="gg-section">
+                <h3>O que é</h3>
+                <p>O GeoGestão é uma plataforma de gestão técnica, operacional e financeira desenvolvida para empresas de georreferenciamento e topografia. Integra dimensionamento de equipes, análise de produtividade, composição de custos, gestão de equipamentos, frota, insumos, cálculo de BDI, formação de preços e acompanhamento contratual em uma interface moderna e responsiva.</p>
+                <p>A solução transforma planilhas complexas de engenharia de custos em processos digitais integrados, proporcionando maior precisão orçamentária, eficiência operacional e suporte à tomada de decisões estratégicas.</p>
+            </section>
+
+            <figure class="gg-fig">
+                <img src="img/geogestao_dashboard.webp" class="gg-shot" alt="Dashboard demonstrativo GeoGestão com valores de orçamento, custo direto, lucro previsto, composição de custos e capacidade operacional" loading="lazy">
+                <figcaption>Visão geral da aplicação: indicadores do orçamento, composição de custos por categoria, preços unitários e capacidade operacional prevista.</figcaption>
+            </figure>
+
+            <section class="gg-section">
+                <h3>Principais recursos</h3>
+                <div class="gg-feature-grid">
+                    <div class="gg-feature"><strong>Orçamentos e BDI</strong><p>Composição dos custos operacionais, formação de preços unitários e comparação de cenários orçamentários.</p></div>
+                    <div class="gg-feature"><strong>Equipes e produtividade</strong><p>Dimensionamento do trabalho de campo, equipes, profissionais e registros de produção por contrato.</p></div>
+                    <div class="gg-feature"><strong>Frota, equipamentos e insumos</strong><p>Cadastros organizados para apoiar estimativas de recursos, logística e custos.</p></div>
+                    <div class="gg-feature"><strong>Clientes e contratos</strong><p>Cadastro e vínculo de contratos a versões de orçamento, com parâmetros preservados.</p></div>
+                    <div class="gg-feature"><strong>Financeiro e relatórios</strong><p>Registro simplificado de receitas e despesas, relatórios de cálculo e exportação CSV ou JSON.</p></div>
+                    <div class="gg-feature"><strong>Experiência responsiva</strong><p>Navegação lateral, indicadores e formulários adaptados a diferentes resoluções de tela.</p></div>
+                </div>
+            </section>
+
+            <section class="gg-section">
+                <h3>Tecnologias e arquitetura</h3>
+                <p>Protótipo web autossuficiente desenvolvido em HTML, CSS e JavaScript com armazenamento local. O repositório também disponibiliza uma base separada em Django para desenvolvimento e evolução futura do backend.</p>
+                <div class="gg-tags">
+                    <span>HTML / CSS / JavaScript</span>
+                    <span>Django (base de desenvolvimento)</span>
+                    <span>Engenharia de Custos</span>
+                    <span>BDI</span>
+                    <span>CSV / JSON</span>
+                </div>
+            </section>
+
+            <div class="gg-actions">
+                <a href="https://danielperitofd.github.io/geogestao/" target="_blank" rel="noopener noreferrer" class="btn">Explorar demonstração online</a>
+                <a href="https://github.com/danielperitofd/geogestao" target="_blank" rel="noopener noreferrer" class="gg-btn-alt">Ver código no GitHub</a>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
